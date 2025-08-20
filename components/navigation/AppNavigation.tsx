@@ -6,6 +6,7 @@ import SingUpScreen from "components/screen/SingUpScreen";
 import WelcomeScreen from "components/screen/WelcomeScreen";
 import StudentScreen from "components/screen/StudentScreen";
 import DashBoardScren from "components/screen/DashBoardScren";
+import ProfileScreen from "components/screen/ProfileScreen";
 
 export type RootStackParamsList = {
   StudentScreen: undefined;
@@ -13,10 +14,9 @@ export type RootStackParamsList = {
   LoginScreen: undefined;
   WelcomeScreen: undefined;
   Home: undefined;
-  DashBoardScren: undefined
-
+  DashBoardScren: undefined;
+  ProfileScreen :undefined
 }
-
 
 const Stack = createNativeStackNavigator<RootStackParamsList>();
 
@@ -34,7 +34,7 @@ const AppNavigation = () => {
         <Stack.Screen name="SignUpScreen" component={SingUpScreen} />
         <Stack.Screen name="LoginScreen" component={LoginScreen} />
         <Stack.Screen name="DashBoardScren" component={DashBoardScren} />
-
+         <Stack.Screen name="ProfileScreen" component={ProfileScreen} />
       </Stack.Navigator>
     </NavigationContainer>
 
